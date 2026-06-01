@@ -39,7 +39,7 @@ jobs:
 
       - name: Send daily digest email
         env:
-          EMAIL_PROVIDER: ${{ vars.EMAIL_PROVIDER }}
+          EMAIL_PROVIDER: resend
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
